@@ -77,6 +77,8 @@
             <slot name="IRQ1.CM85" secure="true"/>
             <slot name="IRQ2.CM85" secure="true"/>
             <slot name="IRQ3.CM85" secure="true"/>
+            <slot name="IRQ4.CM85" secure="true"/>
+            <slot name="IRQ5.CM85" secure="true"/>
         </peripheral>
     </partition>
 </azone>
