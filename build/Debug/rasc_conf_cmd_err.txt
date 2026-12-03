@@ -1,0 +1,46 @@
+Failed to generate project content.
+
+Error extracting CMSIS components
+
+See log file in .metadata/.log for more details.
+Rasc:
+Java was started but returned exit code=1
+-Declipse.p2.max.threads=10
+-Dosgi.requiredJavaVersion=17
+-Dorg.slf4j.simpleLogger.defaultLogLevel=off
+-XX:+UseG1GC
+-XX:+UseStringDeduplication
+-Xms512m
+-Xmx3g
+--add-modules=ALL-SYSTEM
+-Dcom.renesas.cdt.core.ui.menus.RenesasViewsMenuFactory.hide=true
+-Dswt.autoScale=quarter
+-Dswt.autoScale.method=smooth
+-Djava.class.path=C:\Users\a5166677\.renesas\platform\sc\ra\fsp_6.6.0\eclipse\\plugins/org.eclipse.equinox.launcher_1.7.100.v20260527-1335.jar
+-os win32
+-ws win32
+-arch x86_64
+-launcher C:\Users\a5166677\.renesas\platform\sc\ra\fsp_6.6.0\eclipse\rasc.exe
+-name Rasc
+--launcher.library C:\Users\a5166677\.renesas\platform\sc\ra\fsp_6.6.0\eclipse\\plugins/org.eclipse.equinox.launcher.win32.win32.x86_64_1.3.0.v20260203-2149\eclipse_11919.dll
+-startup C:\Users\a5166677\.renesas\platform\sc\ra\fsp_6.6.0\eclipse\\plugins/org.eclipse.equinox.launcher_1.7.100.v20260527-1335.jar
+--launcher.overrideVmargs
+--generate
+--devicefamily ra
+--compiler LLVMARM
+--toolchainversion 13.2.1
+--buildconfiguration Debug C:/Users/a5166677/e2_studio/workspace/UART Serial COM using RA8E1 FPB UART UART Serial COM/configuration.xml
+-vm C:\Users\a5166677\.renesas\platform\sc\ra\fsp_6.6.0\eclipse\\plugins/org.eclipse.justj.openjdk.hotspot.jre.full.stripped.win32.x86_64_21.0.11.v20260515-1531/jre/bin\server\jvm.dll
+-vmargs
+-Declipse.p2.max.threads=10
+-Dosgi.requiredJavaVersion=17
+-Dorg.slf4j.simpleLogger.defaultLogLevel=off
+-XX:+UseG1GC
+-XX:+UseStringDeduplication
+-Xms512m
+-Xmx3g
+--add-modules=ALL-SYSTEM
+-Dcom.renesas.cdt.core.ui.menus.RenesasViewsMenuFactory.hide=true
+-Dswt.autoScale=quarter
+-Dswt.autoScale.method=smooth
+-Djava.class.path=C:\Users\a5166677\.renesas\platform\sc\ra\fsp_6.6.0\eclipse\\plugins/org.eclipse.equinox.launcher_1.7.100.v20260527-1335.jar 

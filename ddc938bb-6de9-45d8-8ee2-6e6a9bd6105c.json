@@ -1,0 +1,3340 @@
+{
+ "sysLibSoftwareComponents": [
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/62d95eb2-8fdf-44ae-a3bf-d7d66829c19c",
+   "name": "AWS DA16xxx WiFi Sockets Wrapper (rm_aws_sockets_wrapper_da16xxx)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.aws.sockets_wrapper.wifi_da16xxx",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/6466bf1a-6111-480d-8703-f714ec479814",
+   "name": "AWS Silex WiFi Sockets Wrapper (rm_aws_sockets_wrapper_silex)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.aws.sockets_wrapper.wifi_silex",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/63347760-2f10-41a4-bd7c-907f1990749e",
+   "name": "Azure RTOS USBX Port (rm_usbx_port)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.azure.usbx_port",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/0d3cec32-0190-46c2-9186-ff7ba2ce197a",
+   "name": "Azure RTOS USBX Port (rm_usbx_port)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.azure.usbx_port_hid",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/48bbe090-284c-4811-8207-5369530ebf41",
+   "name": "Azure RTOS USBX Port (rm_usbx_port)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.azure.usbx_port_pmsc",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "System",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/199417f0-202b-47ad-8a69-9f894af06e15",
+   "name": "IPC Semaphore",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.bsp.ipc_semaphore",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/e8b9f03f-7742-4ee6-8b51-c795c554676b",
+   "name": "Cellular Comm Interface on UART (rm_cellular_comm_uart_aws)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.cellular_interface.comm_uart",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/aa91f2a5-752c-4862-9f2e-47fce41120cb",
+   "name": "AWS Cellular Interface on GM (rm_cellular_gm_aws)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.cellular_interface.gm",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/e9bb2951-0b57-4222-9fa7-923016c57ae6",
+   "name": "AWS Cellular Platform (rm_cellular_platform_aws)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.cellular_interface.platform",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Storage",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/136ae115-f0f0-45e1-8018-29adb2d752e8",
+   "name": "Block Media Custom Implementation (rm_block_media_user)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.custom.block_media",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Storage",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/7292d6c8-c97c-46fb-bf71-cd5bbf183e66",
+   "name": "Block Media Custom Implementation",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.custom.block_media_pmsc",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Analog",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/e5b2efdc-f572-4281-a052-5ec78e909d8a",
+   "name": "ADC Driver on r_adc_b",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.adc_on_adc_b",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Analog",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/d1d97765-883e-4281-a507-0e42b152ca4e",
+   "name": "ADC-DMAC Integration (r_adc)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.adc_on_adc_with_dmac",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/0d2fb0c3-18cd-47eb-a02e-fc547231edfa",
+   "name": "DA16XXX Transport on UART (rm_at_transport_da16xxx_uart)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.at_transport_da16xxx_uart",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Audio",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/1072386c-88a5-4a2a-a78a-42d754bc47bc",
+   "name": "Audio Playback PWM (rm_audio_playback_pwm)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.audio_playback_on_audio_playback_pwm",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/5d5991a0-eb36-423a-9c40-8694c2d6e1dd",
+   "name": "BLE GTL Transport on UART (rm_ble_abs_gtl_transport)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.ble_abs_gtl_transport_uart",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/e7c60e65-5fb3-4e1d-a42f-aeeba329dc73",
+   "name": "BLE Abstraction (rm_ble_abs)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.ble_abs_on_ble",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/1760c497-4ac9-4138-a77f-c6780c6d64b1",
+   "name": "SPP BLE Abstraction (rm_ble_abs_spp)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.ble_abs_spp_on_ble",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/2d819471-d294-45cb-b22e-c0fd1a3c8422",
+   "name": "BLE SPP Transport on SPI (rm_ble_abs_spp_transport)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.ble_abs_spp_transport_spi",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/e6911ff9-b4eb-4e9d-9b29-98faeb10d74f",
+   "name": "BLE SPP Transport on UART (rm_ble_abs_spp_transport)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.ble_abs_spp_transport_uart",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Storage",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/0daf57e2-bb4b-42d6-8197-623a8046e50f",
+   "name": "Block Media RAM Implementation (rm_block_media_ram)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.block_media_ram",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/949c5038-e248-4a19-8612-735a0a567ec7",
+   "name": "I2C Shared Bus (rm_comms_i2c)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.comms_i2c_on_comms_i2c_bus",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/2ec77d2a-85f4-447a-9b94-3c948639876a",
+   "name": "I2C Communication Device (rm_comms_i2c)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.comms_i2c_on_comms_i2c_device",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/5a0edb19-a1ac-43e3-883b-6656900f6f22",
+   "name": "SMBus Resources control (rm_comms_smbus)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.comms_on_smbus_resources_control",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/348a716a-735a-410b-8ebe-9190160420b4",
+   "name": "SPI Shared Bus (rm_comms_spi)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.comms_spi_on_comms_spi_bus",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/2ae8799c-10cd-44c7-8024-915e535bab18",
+   "name": "SPI Communication Device (rm_comms_spi)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.comms_spi_on_comms_spi_device",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/b5820be5-ecba-45f0-8fc2-356ebabf5dff",
+   "name": "USB PCDC Communication Device (rm_comms_usb_pcdc_class)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.comms_usb_pcdc_class_on_usb",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Monitoring",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/101a3277-5cc1-4e1b-9091-efb7223daf9b",
+   "name": "CRC (r_crc)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.crc_on_crc",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/f79ab09b-f3a9-48d5-97aa-448c8ce60370",
+   "name": "Crypto RA2",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.crypto_ra2",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/c7ca997e-935b-490a-bccb-9032e379bf3a",
+   "name": "Crypto AES2",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.crypto.aes2",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/cfa15d91-fc56-4078-a7eb-8b0a890ae14e",
+   "name": "Crypto RSIP-E11A",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.crypto.rsip_e11a",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/9d3a40b9-d075-4629-b040-7aa474aa48cb",
+   "name": "RSIP-E31A Compatibility Mode",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.crypto.rsip_e31a",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Monitoring",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/2f4ffc3c-ca63-436f-a241-e7df246e282f",
+   "name": "Data Operation Circuit (r_doc)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.doc_on_doc",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Graphics",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/62c1b331-394b-48b1-bcca-73aa5eb16d27",
+   "name": "D/AVE 2D Port Interface (r_drw)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.drw",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Analog",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/2aa20a32-6bb4-4b9c-b767-aac14dc092a5",
+   "name": "DSMIF Channel Configuration (r_dsmif)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.dsmif_channel_configuration",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Transfer",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/6972f5dd-c288-4db2-a4e0-3c86af265e59",
+   "name": "Ethernet DMA (r_edmac)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.edmac",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "System",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/6397670b-cf96-428f-ba57-3d3300bf84e0",
+   "name": "Event Link Controller (r_elc)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.elc_on_elc",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/250e21ce-2efd-484b-b534-db16f6845635",
+   "name": "Ethernet (r_ether)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.ether_on_ether",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/81d9eef3-d1b4-432c-b227-bbb57963f4e2",
+   "name": "Ethernet MAC (r_rmac)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.ether_on_rmac",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/a77ac44c-52ab-48f1-8272-7e5f4d1ef6d3",
+   "name": "Ethernet PHY-LSI",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.ether_phy_lsi_on_ether_phy",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/1156f8c3-f6a1-46db-aa62-bdfc94be6d5b",
+   "name": "Ethernet PHY-LSI",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.ether_phy_lsi_on_rmac_phy",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/90daf8b6-eb27-42c4-9419-b8648539e1e4",
+   "name": "Ethernet (r_ethercat_phy)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.ether_phy_on_ethercat_phy",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Storage",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/1e0ab354-2214-48e1-a2a2-0c79dd7238dc",
+   "name": "Flash (r_flash_hp)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.flash_on_flash_hp",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Storage",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/7874444b-4b8a-44e1-beac-c9f25cb81735",
+   "name": "Flash (r_flash_lp)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.flash_on_flash_lp",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Storage",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/d088f494-912b-4dde-b4f9-fbbb14f44f62",
+   "name": "MRAM (r_mram)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.flash_on_mram",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/6b64aaba-11dc-4359-8127-c4c405fe15a1",
+   "name": "FreeRTOS+TCP Wrapper to ethernet driver (rm_freertos_plus_tcp)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.freertos_plus_tcp_on_ether",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Sensor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/6cdf1979-80cf-4001-890a-b92ec4b2cc26",
+   "name": "FS3000 Flow Sensor (rm_fs3000) [Deprecated]",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.fsxxxx_on_fs3000",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/7032f0c7-ec07-435e-8cd5-53cbb1e96643",
+   "name": "Ethernet Generic PTP Timer (r_gptp)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.gptp_on_gptp",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/5f2e840a-22aa-4ffa-b80b-c5420c617b89",
+   "name": "USB HCDC (r_usb_hcdc)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.hcdc_class_on_usb",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/6437f608-2bd9-40b6-ac1b-34fe1a6403c6",
+   "name": "USB HCDC (r_usb_hcdc_ecm)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.hcdc_ecm_on_usb",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/b6ba0c0a-46bf-46dd-aeff-cdd56fa55caa",
+   "name": "USB HCDC (r_usb_hcdc)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.hcdc_on_usb",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/f0358b00-4beb-4ac3-9ae3-80a7befd0b74",
+   "name": "USB HHID (r_usb_hhid)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.hhid_class_on_usb",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/9b7e90cd-fb7f-468e-8b6c-e191569f8449",
+   "name": "USB HHID (r_usb_hhid)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.hhid_on_usb",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/1d213cfa-b44c-4c0f-a040-314827cf28bd",
+   "name": "USB HMSC (r_usb_hmsc)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.hmsc_on_usb",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Sensor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/8c5b46dd-57da-403a-9975-341a75863e76",
+   "name": "HS300X Temperature/Humidity Sensor (rm_hs300x) [Deprecated]",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.hs300x_on_hs300x",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Sensor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/7098f93c-c6d5-4331-bacc-6d950eb4e17c",
+   "name": "HS400X Temperature/Humidity Sensor (rm_hs400x) [Deprecated]",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.hs400x_on_hs400x",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/27b564d5-888d-401f-af1d-7e103470f0fc",
+   "name": "HTTP Client/Server on DA16XXX (rm_http_onchip_da16xxx)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.http_onchip_da16xxx",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/5e2ec78c-22d8-4cda-9c76-cf7540459e6f",
+   "name": "USB Host Vendor class (r_usb_hvnd)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.hvnd_class_on_usb",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/eb1ef8eb-6e65-4a1e-81db-3d0dab1c0ab1",
+   "name": "USB Host Vendor class (r_usb_hvnd)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.hvnd_on_usb",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "DSP",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/51f9fe63-50f3-4087-b9d2-14610874f77c",
+   "name": "IIR Filter Accelerator (r_iirfa)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.iir_on_iirfa",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "System",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/1f738e49-a2b6-4d8f-83c1-7ba82cfa7f9a",
+   "name": "IPC (r_ipc)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.ipc_on_ipc",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Graphics",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/6018b51f-04d6-4082-9018-5801d1f1e67c",
+   "name": "JPEG Codec (r_jpeg)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.jpeg",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/070763bd-4aa7-4430-ad56-e3776123691f",
+   "name": "Switch (r_layer3_switch)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.layer3_switch",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/c8ec7dff-d559-4608-aa24-61b9678575a0",
+   "name": "LIN (r_sau_lin)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.lin_on_sau_lin",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Power",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/226e75cc-ab8d-4bd7-9da0-55150afdce4d",
+   "name": "Low Power Modes (r_lpm)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.lpm",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Monitoring",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/d3813d4b-3b11-4ea1-a918-ff9cffddc14e",
+   "name": "Low/Programmable Voltage Detection (r_lvd)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.lvd",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Graphics",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/47bdecdd-7735-4ebd-a79a-01b889355197",
+   "name": "MIPI Camera Interface (r_mipi_csi)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.mipi_csi",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Graphics",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/d4a9d194-1910-4817-b7a1-94feee92555d",
+   "name": "MIPI Display (r_mipi_dsi)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.mipi_dsi",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Graphics",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/37d66cdc-f68a-46b8-ac4d-af0178246236",
+   "name": "MIPI Physical Layer (r_mipi_phy)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.mipi_phy",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/957a8281-d749-4a66-86d8-fc0619886f0b",
+   "name": "MQTT Client on DA16XXX (rm_mqtt_onchip_da16xxx)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.mqtt_onchip_da16xxx",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/41451c21-cc83-4822-ae36-7e8245167f02",
+   "name": "NFC IoT Reader on PTX (rm_nfc_reader_ptx)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.nfc_reader_ptx",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/b427a516-70d4-4648-9c23-e9e972c26657",
+   "name": "USB PAUD (r_usb_paud_class)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.paud_class_on_usb",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/868c29d0-ddb4-480c-a27c-81890a87a34b",
+   "name": "USB PAUD (r_usb_paud)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.paud_on_usb",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/5df6df08-0977-433a-ae28-85e16ae53266",
+   "name": "USB PCDC (r_usb_pcdc_class)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.pcdc_class_on_usb",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/5445d5ab-fb82-4da2-8c29-969fb3cb91ef",
+   "name": "USB PCDC (r_usb_pcdc)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.pcdc_on_usb",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/483e65a2-23ce-4944-bf5c-bb5c31706a0f",
+   "name": "USB PCDC 2channel (r_usb_pcdc)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.pcdc2_on_usb",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/1838915d-31ab-4763-86c5-bc609b4bb961",
+   "name": "USB PHID (r_usb_phid_class)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.phid_class_on_usb",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/d52b5991-31b6-46de-aa31-172b45816736",
+   "name": "USB PHID (r_usb_phid)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.phid_on_usb",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/52f903e8-9710-4f9a-9a6e-a71c45467f97",
+   "name": "USB PHID 2channel (r_usb_phid)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.phid2_on_usb",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/29377391-9e54-4971-934f-6b1b47466bd8",
+   "name": "USB PMSC (r_usb_pmsc_class)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.pmsc_class_on_usb",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/9f2b0695-9e71-4dfe-b1b6-ae8a4f428a63",
+   "name": "USB PMSC (r_usb_pmsc)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.pmsc_on_usb",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/5439efcd-f427-4404-bf26-e82f2178d3d9",
+   "name": "USB PPRN (r_usb_pprn_class)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.pprn_class_on_usb",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/d555fa1b-6b0c-4e8d-bf4c-dfeaa0a8590f",
+   "name": "USB PPRN (r_usb_pprn)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.pprn_on_usb",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/b50a7141-28e3-4ee0-b534-74e6ee84f243",
+   "name": "PTP (r_ptp)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.ptp",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/50995bae-3df3-43ca-a99d-04ecdba2aef6",
+   "name": "USB PVND (r_usb_pvnd_class)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.pvnd_class_on_usb",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/2a26b94f-8373-43f3-8079-9fde0c58eaa6",
+   "name": "USB PVND (r_usb_pvnd)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.pvnd_on_usb",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/712af113-7d38-48c1-ade5-50855c572d56",
+   "name": "AWS PKCS11 PAL on LittleFS (rm_aws_pkcs11_pal_littlefs)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.rm_aws_pkcs11_pal_littlefs",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/9dcf5856-8f35-4a48-b268-4c1d41669a9d",
+   "name": "Trusted Firmware-M BL2 Port (rm_bl2_port)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.rm_bl2_port",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Storage",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/338db546-4079-4524-b253-08c4088501b3",
+   "name": "Block Media SD/MMC (rm_block_media_sdmmc)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.rm_block_media_on_rm_block_media_sdmmc",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Storage",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/eb606fa9-7b34-433a-9cd8-0ae26484ce22",
+   "name": "Block Media SPI Flash (rm_block_media_spi)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.rm_block_media_on_rm_block_media_spi",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Storage",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/4caa54db-dc6b-42a2-8427-c1c964d1a6e7",
+   "name": "Block Media USB (rm_block_media_usb)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.rm_block_media_on_rm_block_media_usb",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/85b783f7-e77e-4abe-a950-78b6404250b6",
+   "name": "Socket Communication Device (rm_comms_socket)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.rm_comms_on_lwip",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/d67e835b-0bd8-4987-934a-4b3af7365b6f",
+   "name": "SMBus Communication Device (rm_comms_smbus)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.rm_comms_on_smbus",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/6360e22d-9404-421d-afaf-55ad332e13f5",
+   "name": "UART Communication Device (rm_comms_uart)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.rm_comms_on_uart",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/42001f8a-4208-455d-8d49-de1d5881b38d",
+   "name": "USB PCDC Communication Device (rm_comms_usb_pcdc)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.rm_comms_on_usb_pcdc",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/073ca10f-5a22-40e5-8db0-e899ba29e019",
+   "name": "MbedTLS FSP Port (rm_mbedtls)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.rm_mbedtls",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Bootloader",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/d3597063-e71a-4ac9-ad69-7d5b54866ae5",
+   "name": "MCUboot External Memory (OSPI_B)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.rm_mcuboot_ext_memory_interface_ospi_b",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Bootloader",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/f1598c81-a808-4466-a12b-6c88a56a334e",
+   "name": "MCUboot External Memory (QSPI)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.rm_mcuboot_external_memory_interface_qspi",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Bootloader",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/a79bc36e-802f-404b-ad62-62b4294ab796",
+   "name": "MCUboot Port for RA (rm_mcuboot_port)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.rm_mcuboot_port",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/99f74545-da3f-49e6-86ec-25c39542c294",
+   "name": "MbedTLS Crypto Port (rm_psa_crypto)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.rm_psa_crypto",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/12c32c0f-160b-423e-b2a3-95bd546ce3d3",
+   "name": "Trusted Firmware-M Port (rm_tfm_port)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.rm_tfm_port",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/a01fd11a-0094-4b22-b1b1-41bf6342a7c0",
+   "name": "Key Injection for PSA Crypto",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.rsip_e11a_key_injection",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/78e65a68-e478-46ba-bf0d-7c43e12988c2",
+   "name": "RSIP Protected Mode (r_rsip_protected)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.rsip_e11a_protected",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/366d187b-ea53-44a4-aa4f-58d5ec403b1f",
+   "name": "Key Injection for PSA Crypto",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.rsip_e31a_key_injection",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/f30e7400-393f-469a-b302-c8afd4435a8c",
+   "name": "RSIP Protected Mode (r_rsip_protected)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.rsip_e31a_protected",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/21645b33-e1c6-4deb-a78c-727c44431afd",
+   "name": "Key Injection for PSA Crypto",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.rsip_e50d_key_injection",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/402b54d0-5975-4c94-be84-e65cc1e4c551",
+   "name": "RSIP Protected Mode (r_rsip_protected)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.rsip_e50d_protected",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/0d94425e-97fe-496a-a450-b0ae171ed880",
+   "name": "RSIP-E50D Compatibility Mode",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.rsip_e50d.plaintext",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/f7196c38-510f-4c94-aa8f-bcf38dd62816",
+   "name": "Key Injection for PSA Crypto",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.rsip_e51a_key_injection",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/5f3b164c-ca1f-4da6-9e4c-f24f2e2d0256",
+   "name": "RSIP Protected Mode (r_rsip_protected)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.rsip_e51a_protected",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/2f1a33fe-466b-467f-b093-b3f537d28ae5",
+   "name": "RSIP Compatibility Mode",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.rsip_e51a.plaintext",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/52764a6a-9bdb-46a4-a5c5-4711d415ac01",
+   "name": "SCE Protected Mode",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.sce_protected",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/c24088a6-87d0-4dd1-944f-9d48d6093e4a",
+   "name": "SCE5",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.sce5",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/ef5f1986-3950-4760-a6fb-2f421aed8d32",
+   "name": "Key Injection for PSA Crypto",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.sce5_key_injection",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/331c2276-ee5e-4eec-ad31-df68d9bff23c",
+   "name": "SCE5B",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.sce5b",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/50d9bb62-4b98-48f6-b73b-d59a6f5a4211",
+   "name": "Key Injection for PSA Crypto",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.sce5b_key_injection",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/549cc970-95c2-4586-bedd-561f01e95edd",
+   "name": "SCE7",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.sce7",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/6808c33d-8c38-4a6f-a02f-63b3b58e8e6b",
+   "name": "Key Injection for PSA Crypto",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.sce7_key_injection",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/934f78eb-97e8-49c2-a058-fb2f7ad2b66d",
+   "name": "Key Injection for PSA Crypto",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.sce9_key_injection",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/d08f98e6-4d91-4323-b5da-04197b1ab52f",
+   "name": "SCE Compatibility Mode",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.sce9.plaintext",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Analog",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/2f012bff-f9e1-42ec-8bd8-96c120906028",
+   "name": "SDADC Channel Configuration (r_sdadc)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.sdadc_channel",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Timers",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/e91478f5-4af7-4908-8a90-6ea718c07898",
+   "name": "Three-Phase PWM (r_gpt_three_phase)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.three_phase_on_gpt_three_phase",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "CapTouch",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/cb0e5783-97f9-4b82-ac28-6473bfd727cc",
+   "name": "Touch (rm_touch)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.touch_on_touch",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Transfer",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/6152ab6a-b2e5-4204-823e-691b33b09965",
+   "name": "Transfer (r_dmac)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.transfer_on_dmac",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Transfer",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/eae158e0-ade7-43dc-a1c0-90ecb400796c",
+   "name": "Transfer (r_dtc)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.transfer_on_dtc",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/d30b3be0-ff50-4462-a1b6-5ca83a77bf9f",
+   "name": "TRNG",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.trng",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/d3ac795a-a5f7-49c7-afee-25fb708fdfcb",
+   "name": "USB Composite (r_usb_composite)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.usb_composite",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/20c47561-aa71-419a-acf3-3fa47daa3e85",
+   "name": "USB Type C (r_usb_typec)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.usbcc_on_usb_typec",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Connectivity",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/f3dcee31-a1bd-4200-b1f7-d63d17baab21",
+   "name": "USB Composite (r_usb_composite)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.usbx_composite",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Graphics",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/2605da94-6e57-40f3-874c-5be1dbc43429",
+   "name": "Video Input (r_vin)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.vin",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Monitoring",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/6e8d3038-96d1-48c1-9e0e-2d15ee3f3f96",
+   "name": "Independent Watchdog (r_iwdt)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.watchdog_on_iwdt",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Monitoring",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/27faf5be-0e98-41b5-b11b-742ed6554380",
+   "name": "Watchdog (r_wdt)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.watchdog_on_wdt",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/be96cb32-90bc-466b-a199-8d81487196f3",
+   "name": "WiFi DA16XXX Framework Driver (rm_wifi_da16xxx)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.wifi_da16xxx",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/d54e0fec-905a-4f53-95ea-bb4d3ca3a906",
+   "name": "WiFi Onchip Silex Driver using UART (rm_wifi_onchip_silex)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.wifi_onchip_silex_using_sci_uart",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/c9907718-6d7f-4f05-919d-345b6e15b1f8",
+   "name": "WiFi Onchip Silex Driver using UART (rm_wifi_onchip_silex)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.wifi_onchip_silex_using_sci_uart_azure",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/38bf7c28-c93c-457c-90ed-f9d57551877e",
+   "name": "WiFi Common",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.wifi.common",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Sensor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/1f8649ab-e088-4cbb-8c2a-b323f0d40eb9",
+   "name": "ZMOD4410 IAQ 1st Generation (rm_zmod4xxx) [Deprecated]",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.zmod4410_iaq_1st_on_zmod4xxx",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Sensor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/3947d7cf-efb6-4b09-8f17-7df3ed070380",
+   "name": "ZMOD4410 IAQ 2nd Generation (rm_zmod4xxx) [Deprecated]",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.zmod4410_iaq_2nd_on_zmod4xxx",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Sensor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/a9daf66c-1895-42a2-a420-224191672c72",
+   "name": "ZMOD4410 IAQ 2nd Generation Ultra Low Power (rm_zmod4xxx) [Deprecated]",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.zmod4410_iaq_2nd_ulp_on_zmod4xxx",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Sensor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/00c7b91a-6bb5-4529-a2eb-418857b1ebb9",
+   "name": "ZMOD4410 PBAQ (rm_zmod4xxx) [Deprecated]",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.zmod4410_pbaq_on_zmod4xxx",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Sensor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/49340f15-67fd-4c14-99f3-a25ace5a7100",
+   "name": "ZMOD4410 Relative IAQ (rm_zmod4xxx) [Deprecated]",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.zmod4410_rel_iaq_on_zmod4xxx",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Sensor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/681893ca-4b20-4904-8a59-374b84343de8",
+   "name": "ZMOD4410 Relative IAQ Ultra Low Power (rm_zmod4xxx) [Deprecated]",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.zmod4410_rel_iaq_ulp_on_zmod4xxx",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Sensor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/6f90ce6d-2619-469d-8697-3dac7484a5e1",
+   "name": "ZMOD4410 Sulfur-based Odor (rm_zmod4xxx) [Deprecated]",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.zmod4410_sulfur_on_zmod4xxx",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Sensor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/bc0584fe-7437-4445-994a-123e7ea35e3e",
+   "name": "ZMOD4450 RAQ (rm_zmod4xxx) [Deprecated]",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.zmod4450_raq_on_zmod4xxx",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Sensor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/8b99154f-57ce-47a5-bfd8-993152548a3b",
+   "name": "ZMOD4510 Compensation for oxidizing gases option (rm_zmod4xxx) [Deprecated]",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.zmod4510_compensation_on_zmod4xxx",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Sensor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/031af0c8-1ad6-4f28-bcbc-43e9aab73bc2",
+   "name": "ZMOD4510 Compensation for oxidizing gases ULP option (rm_zmod4xxx) [Deprecated]",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.zmod4510_compensation_ulp_on_zmod4xxx",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Sensor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/9c13b9e9-49ae-4d66-aa72-c8b3911ed2f8",
+   "name": "ZMOD4510 NO2 O3 (rm_zmod4xxx) [Deprecated]",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.zmod4510_no2_o3_on_zmod4xxx",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Sensor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/be5ec09c-d157-454a-927f-41c9f804389f",
+   "name": "ZMOD4510 OAQ 2nd Generation (rm_zmod4xxx) [Deprecated]",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.zmod4510_oaq_2nd_on_zmod4xxx",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Sensor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/d1ea9fae-8804-40f7-81c2-3e7e40f244a7",
+   "name": "ZMOD4XXX Gas Sensor (rm_zmod4xxx) [Deprecated]",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.driver.zmod4xxx_on_zmod4xxx",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Audio",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/627ba102-7b6b-482f-8340-0bf0dbf308ab",
+   "name": "ADPCM Decoder (rm_adpcm_decoder)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.adpcm_decoder_on_adpcm_decoder",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Sensor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/86b6b6c7-faa3-456c-a803-4e117115f339",
+   "name": "RRH47000 NDIR CO2 Sensor Module (rm_rrh47000) [Deprecated]",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.air_sensor_on_rrh47000",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Sensor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/0d8b00b4-6106-4363-a2b4-fe5475d206d7",
+   "name": "RRH62000 All-in-one Air Quality Module (rm_rrh62000) [Deprecated]",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.air_sensor_on_rrh62000",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/e40336c7-652f-40c3-8e77-8056ff74268f",
+   "name": "GTL BLE Abstraction (rm_ble_abs_gtl)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.ble_abs_gtl",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Graphics",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/163e42e6-cd04-44c6-8758-4c8a62686b5d",
+   "name": "SEGGER emWin RA Port (rm_emwin_port)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.emwin_port",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/b88e0d4c-99ab-4722-a04f-f530bfbfb4ea",
+   "name": "EtherCAT SSC Port (rm_ethercat_ssc_port)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.ethercat_ssc_port_on_ethercat_ssc_port",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/cb783cc3-5fbb-4c1b-b019-11e9635478a3",
+   "name": "EtherCAT SSC Port Hardware",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.ethercat_ssc_port.hardware",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/4dd56b34-a1ad-42af-9463-2ea39655f267",
+   "name": "lwIP Wrapper to r_ether (rm_lwip_ether)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.lwip_nic_on_ether",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/83c014c1-37ee-476f-bfea-17e9096b81ea",
+   "name": "lwIP system baremetal (rm_lwip_sys_baremetal)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.lwip_sys_baremetal",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/cce833b0-e28f-4377-84ab-d8d2e2868b4e",
+   "name": "lwIP system freertos Ethernet (rm_lwip_sys_freertos)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.lwip_sys_freertos",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Bootloader",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/b08a3ad9-aba9-4e2a-a50f-53add92c0dd5",
+   "name": "MCUboot Custom Crypto (Protected Mode)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.mcuboot_protected_mode",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Motor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/a06502f3-22e9-4e33-83ad-4efad58a11ef",
+   "name": "Shared ADC module (on rm_motor_120_driver)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.motor_120_adc_shared",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Motor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/6e1b5561-961d-41f3-a24a-ceec6fecb698",
+   "name": "120-degree conduction control with Hall sensors (rm_motor_120_control_hall)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.motor_120_control_on_motor_120_control_hall",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Motor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/bdb7e14f-f8e5-4ec7-939e-cc793b0e7692",
+   "name": "120-degree conduction control sensorless (rm_motor_120_control_sensorless)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.motor_120_control_on_motor_120_control_sensorless",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Motor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/156063c4-5396-4a4b-9f82-999213a79f33",
+   "name": "Motor 120 degree control (rm_motor_120_degree)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.motor_120_degree",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Motor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/6788b84c-1c75-4194-9aae-151521052ed8",
+   "name": "ADC and PWM modulation  (rm_motor_120_driver)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.motor_120_driver",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Motor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/45a25ff4-cd40-4989-8b27-15fa8de5a6e4",
+   "name": "Shared ADC module (on rm_motor_driver)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.motor_adc_shared",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Motor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/4921b815-afe6-4d25-bc92-55401ba7de6c",
+   "name": "Motor Angle and Speed Calculation with encoder (rm_motor_sense_encoder)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.motor_angle_on_motor_encoder",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Motor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/9f260901-b79f-46fa-9f9d-539f0e0257d1",
+   "name": "Motor Angle and Speed Estimation (rm_motor_estimate)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.motor_angle_on_motor_estimate",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Motor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/c525a9b9-5dfb-4b81-a020-37ceacfc6a85",
+   "name": "Motor Angle and Speed Calculation with Hall sensors (rm_motor_sense_hall)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.motor_angle_on_motor_hall",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Motor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/abed1afd-e4f7-46a6-956b-ca90a3ac725e",
+   "name": "Motor Angle and Speed Calculation with induction sensor (rm_motor_sense_induction)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.motor_angle_on_motor_induction",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Motor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/194f2e7e-ab84-4a40-bb64-08f5fafd4aef",
+   "name": "Motor Current Controller (rm_motor_current)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.motor_current",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Motor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/75733c7c-e980-4704-8b22-0e829e2dc5ef",
+   "name": "ADC and PWM Modulation (rm_motor_driver)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.motor_driver",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Motor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/4c105002-e5c3-45b1-b04a-233ae75b0ee7",
+   "name": "Motor Encoder Vector Control (rm_motor_encoder)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.motor_encoder",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Motor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/189021f4-620a-4e9f-b9e9-6fee9473b945",
+   "name": "Motor Vector Control with hall sensors(rm_motor_hall)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.motor_hall",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Motor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/ae5f7cb6-768a-424a-9e47-3106c11104f6",
+   "name": "Motor vector control with induction sensor (rm_motor_induction)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.motor_induction",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Motor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/ad6acfec-74e9-4c6d-b92a-a911af4764a1",
+   "name": "Motor inertia estimation (rm_motor_inertia_estimate)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.motor_inertia_estimate",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Motor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/7b7029da-274b-4a6c-988a-ecb22bcbd7d5",
+   "name": "Motor Position Controller (rm_motor_position)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.motor_position",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Motor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/8f8cc533-507e-432b-b7a7-4e22280cc546",
+   "name": "Motor return origin function (rm_motor_return_origin)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.motor_return_origin",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Motor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/a60371e2-ab89-4f2c-b5d1-d9ea78df3802",
+   "name": "Motor Sensorless Vector Control (rm_motor_sensorless)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.motor_sensorless",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Motor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/7d01f393-625f-4467-a13a-bc1c2f1b47fc",
+   "name": "Motor Speed Controller (rm_motor_speed)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.motor_speed",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "AI",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/3e99277b-bb86-4aa2-8fff-e7968c5a8aab",
+   "name": "Data Collector (rm_rai_data_collector)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rai_data_collector_on_rai_data_collector",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "AI",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/2fff3af0-97fd-4034-86ec-2cb31991991a",
+   "name": "Data Shipper (rm_rai_data_shipper)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rai_data_shipper_on_rai_data_shipper",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Storage",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/20989539-0c23-4298-ad7b-c1814fb5cdd1",
+   "name": "AWS OTA PAL (rm_aws_ota_pal_mcuboot)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_aws_ota_pal_mcuboot",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/0d4c1ffb-b6f6-48c8-9de0-fdcf2cbcd4b4",
+   "name": "BLE Mesh Network modules| BLE Mesh Access (rm_ble_mesh_access)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_access_on_rm_ble_mesh",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/69a56bb5-1092-4f22-963d-330ffa23caf8",
+   "name": "BLE Mesh Network modules|BLE Mesh Bearer (rm_ble_mesh_bearer)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_bearer_on_rm_ble_mesh_bearer",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/9df68801-1d2c-4da3-a1d1-873ff15fca63",
+   "name": "BLE Mesh Network modules|BLE Mesh Config Client (rm_mesh_config_clt)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_config_client_on_rm_mesh_config_clt",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/19114a3c-d58f-4ac9-8d14-a382796ce3c7",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Health Server (rm_mesh_health_srv)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_health_server_on_rm_mesh_health_srv",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/9eee5cfd-157b-4c1d-ae03-adf7266a9094",
+   "name": "BLE Mesh Network modules|BLE Mesh Lower Trans (rm_ble_mesh_lower_trans)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_lower_trans_on_rm_ble_mesh_lower_trans",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/78bfd5eb-904c-4538-9e9c-2b57b1ab5e22",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Generic Battery Client (rm_mesh_generic_battery_clt)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_client_on_rm_mesh_generic_battery_clt",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/085bdbf5-708a-4e4d-a5b0-4eb69e400c1a",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Generic Default Transition Time Client (rm_mesh_generic_dtt_clt)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_client_on_rm_mesh_generic_dtt_clt",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/44264b29-0fb9-4027-92dc-82ef6f4c6ea3",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Generic Level Client (rm_mesh_generic_level_clt)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_client_on_rm_mesh_generic_level_clt",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/39b61723-8eb6-45f3-8188-cf9122df395f",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Generic Location Client (rm_mesh_generic_loc_clt)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_client_on_rm_mesh_generic_loc_clt",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/fd38c4a4-7d86-4e1e-b0d9-e7d949d3b55a",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Generic On Off Client (rm_mesh_generic_on_off_clt)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_client_on_rm_mesh_generic_on_off_clt",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/39149b5f-eb3b-4b86-a688-ca931ba6d6f8",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Generic Power Level Client (rm_mesh_generic_pl_clt)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_client_on_rm_mesh_generic_pl_clt",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/21bd027e-677c-4590-9853-08e32600cc84",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Generic Power On Off Client (rm_mesh_generic_poo_clt)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_client_on_rm_mesh_generic_poo_clt",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/30705059-4b5e-4792-80ac-b037097492bf",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Generic Property Client (rm_mesh_generic_prop_clt)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_client_on_rm_mesh_generic_prop_clt",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/df883f7b-6c19-4f3f-8511-0c16aa74e5c9",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Health Client (rm_mesh_health_clt)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_client_on_rm_mesh_health_clt",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/f9f57178-422e-4e4e-a36c-e22974f3b6f1",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Light Control Client (rm_mesh_light_ctl_clt)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_client_on_rm_mesh_light_ctl_clt",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/350de2d3-a55f-4cae-bd57-7b4281f9752c",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Light HSL Client (rm_mesh_light_hsl_clt)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_client_on_rm_mesh_light_hsl_clt",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/97d01d14-5610-4d66-9511-cb2a38bf279b",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Light Lightness Controller Client (rm_mesh_light_lc_clt)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_client_on_rm_mesh_light_lc_clt",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/3ed81d7a-d809-41b0-8baf-a20e0ecca779",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Light Lightness Client (rm_mesh_light_lightness_clt)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_client_on_rm_mesh_light_lightness_clt",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/4e60c7d2-2f7a-428f-86ca-518931f9a7dd",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Light XYL Client (rm_mesh_light_xyl_clt)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_client_on_rm_mesh_light_xyl_clt",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/d2af2939-b608-4b57-9f78-120c35e8b00c",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Scene Client (rm_mesh_scene_clt)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_client_on_rm_mesh_scene_clt",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/3f2cc059-d188-4c68-acf8-7970d9f471f9",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Scheduler Client (rm_mesh_scheduler_clt)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_client_on_rm_mesh_scheduler_clt",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/5a8c8b99-9151-4c34-9c04-81d5bfb0aa5a",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Sensor Client (rm_mesh_sensor_clt)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_client_on_rm_mesh_sensor_clt",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/983b0342-17e5-46bb-a37a-3bc9dd1dcb85",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Time Client (rm_mesh_time_clt)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_client_on_rm_mesh_time_clt",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/dd220245-62a0-415e-a9e0-d9647cf61117",
+   "name": "BLE Mesh Network modules|BLE Mesh Config Server (rm_mesh_config_srv)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_server_on_rm_mesh_config_srv",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/05336637-1551-4724-bb98-b5d08cbfbd88",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Generic Admin Property Server (rm_mesh_generic_admin_prop_srv)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_server_on_rm_mesh_generic_admin_prop_srv",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/21a19b98-6559-4e16-a152-7c326b84645e",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Generic Battery Server (rm_mesh_generic_battery_srv)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_server_on_rm_mesh_generic_battery_srv",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/90ada821-8349-4da9-a2fa-680390231e80",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Generic Client Property Server (rm_mesh_generic_client_prop_srv)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_server_on_rm_mesh_generic_client_prop_srv",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/dfa8b273-2454-4b7a-b4e6-abb28489ca26",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Generic Default Transition Time Server (rm_mesh_generic_dtt_srv)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_server_on_rm_mesh_generic_dtt_srv",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/5021e9b9-3d43-4c47-8fe3-7b0f7f48e04a",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Generic Level Server (rm_mesh_generic_level_srv)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_server_on_rm_mesh_generic_level_srv",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/fd644d05-ae55-4b4f-b435-6870bf2a3617",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Generic Location Server (rm_mesh_generic_loc_srv)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_server_on_rm_mesh_generic_loc_srv",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/594d5c37-5abe-4866-bae3-487f3c7cd547",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Generic Manufacturer Property Server (rm_mesh_generic_mfr_prop_srv)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_server_on_rm_mesh_generic_mfr_prop_srv",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/2da64ed0-5119-42c5-a8f0-c202640883d8",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Generic On Off Server (rm_mesh_generic_on_off_srv)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_server_on_rm_mesh_generic_on_off_srv",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/b1bce2c1-0a26-4688-beae-ba367eed530f",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Generic Power Level Server (rm_mesh_generic_pl_srv)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_server_on_rm_mesh_generic_pl_srv",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/cfefff38-31b7-4b62-a3f6-a7c9895b9f67",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Generic Power On Off Server (rm_mesh_generic_poo_srv)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_server_on_rm_mesh_generic_poo_srv",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/e029e00a-dee9-4481-81cb-89af6a8864b1",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Generic User Property Server (rm_mesh_generic_user_prop_srv)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_server_on_rm_mesh_generic_user_prop_srv",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/61709fe0-24f9-4893-af90-40de432e5a23",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Light Control Server (rm_mesh_light_ctl_srv)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_server_on_rm_mesh_light_ctl_srv",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/85de0c2d-0f37-4d94-b803-39522dcf0821",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Light HSL Server (rm_mesh_light_hsl_srv)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_server_on_rm_mesh_light_hsl_srv",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/790de086-0ae5-4542-98a0-e8ee0129aa50",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Light Lightness Controller Server (rm_mesh_light_lc_srv)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_server_on_rm_mesh_light_lc_srv",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/f93a895b-b51a-43f2-bafc-8391eb3ab500",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Light Lightness Server (rm_mesh_light_lightness_srv)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_server_on_rm_mesh_light_lightness_srv",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/524222e6-0475-448c-aee8-5b94fdca0267",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Light XYL Server (rm_mesh_light_xyl_srv)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_server_on_rm_mesh_light_xyl_srv",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/28155259-45ad-46fb-b4d6-0e673b43b1ba",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Scheduler Server (rm_mesh_scheduler_srv)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_server_on_rm_mesh_scheduler_srv",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/407e5e18-20f4-45d9-be90-f669e246b1d3",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Sensor Server (rm_mesh_sensor_srv)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_server_on_rm_mesh_sensor_srv",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/ea20ddf7-3ead-4687-bfe8-3d337ff5483c",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Time Server (rm_mesh_time_srv)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_model_server_on_rm_mesh_time_srv",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/c78e3bd1-63d4-46cd-acbc-452d45d93664",
+   "name": "BLE Mesh Network modules|BLE Mesh Network (rm_ble_mesh_network)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_network_on_rm_ble_mesh_network",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/7b8c976d-ae15-4a68-97ce-3f7719b1b3ae",
+   "name": "BLE Mesh Network modules|BLE Mesh (rm_ble_mesh)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_on_rm_ble_mesh",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/a6fd835a-4557-470c-a49f-9e6a8ef88d0f",
+   "name": "BLE Mesh OS on FreeRTOS (rm_mesh_os_freertos)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_os_on_rm_ble_mesh_os_awsfreertos",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/2b85b052-05af-4425-bd80-26c78b152b31",
+   "name": "BLE Mesh OS on Baremetal (rm_mesh_os_baremetal)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_os_on_rm_ble_mesh_os_baremetal",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/4d04aade-f425-4061-9f85-f140252d8e4f",
+   "name": "BLE Mesh Network modules|BLE Mesh Provision (rm_ble_mesh_provision)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_provision_on_rm_ble_mesh_provision",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/ea205fe4-dc4c-435d-bee3-80ee0cfead23",
+   "name": "BLE Mesh Network modules|BLE Mesh Model Scene Server (rm_mesh_scene_srv)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_scene_server_on_rm_mesh_scene_srv",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/4ed13f18-35d3-4860-a727-edcafdecc1af",
+   "name": "BLE Mesh Timer on FreeRTOS (rm_mesh_timer_freertos)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_timer_on_rm_ble_mesh_timer_awsfreertos",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/45ca1a75-c81b-4d72-96ad-d8dfa8be5ca5",
+   "name": "BLE Mesh Timer on Baremetal (rm_mesh_timer_baremetal)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_timer_on_rm_ble_mesh_timer_baremetal",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/63f3d20f-4a75-4e5c-86bb-01ab27f55670",
+   "name": "BLE Mesh Network modules|BLE Mesh Upper Trans (rm_ble_mesh_upper_trans)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ble_mesh_upper_trans_on_rm_ble_mesh_upper_trans",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "DSP",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/91c0ec83-43f1-4ec0-9ed0-8d0dbeab9244",
+   "name": "MACL (rm_cmsis_dsp)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_cmsis_dsp",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "AI",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/58f475ef-d1f9-4d49-a449-f4e99388c6a9",
+   "name": "Arm Ethos-U Core Driver Wrapper (rm_ethosu)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ethosu",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Storage",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/e89e3716-1872-4971-a46f-2f6c3f484449",
+   "name": "FileX I/O (rm_filex_block_media)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_filex_block_media",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Storage",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/91557022-5a73-4e08-9766-6c5853ff7824",
+   "name": "FileX I/O (rm_filex_levelx_nor)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_filex_levelx_nor",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Storage",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/f2b62569-664b-4c54-b144-45d24d238c2d",
+   "name": "FreeRTOS+FAT Port for RA (rm_freertos_plus_fat)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_freertos_plus_fat",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "RTOS",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/a2e7c9d2-d75b-4586-b1ec-ea44261be14c",
+   "name": "FreeRTOS Port (rm_freertos_port)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_freertos_port",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Graphics",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/f42a6a96-1cf1-4cdd-a533-3da3cb97df2e",
+   "name": "Azure RTOS GUIX Port (rm_guix_port)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_guix_port",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Storage",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/c7214a90-06f7-45af-a142-a65a2ea99f1f",
+   "name": "LevelX NOR Port (rm_levelx_nor_spi)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_levelx_nor_spi",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Storage",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/d05c5a1a-5037-4f9c-9229-5667031c6e88",
+   "name": "LittleFS on Flash (rm_littlefs_flash)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_littlefs",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Storage",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/76057486-3d1d-4c8b-a378-1705f0fc6261",
+   "name": "LittleFS on SPI Flash (rm_littlefs_spi_flash)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_littlefs_spi_flash",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Graphics",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/086c710e-1386-4878-b303-53071a46813f",
+   "name": "LVGL Port (rm_lvgl_port)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_lvgl_port",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/79520f98-bfde-4f75-bdd9-a76e4c09e9b2",
+   "name": "MCUBoot TinyCrypt H/W Acceleration (rm_mcuboot_tinycrypt_port)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_mcuboot_tinycrypt_port",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/e05256e4-9563-491a-8ad4-9964fff12416",
+   "name": "MCUBoot TinyCrypt H/W Acceleration (rm_mcuboot_tinycrypt_port_aes2)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_mcuboot_tinycrypt_port_aes2",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/8d5a9540-0dd3-476c-8cc4-f51c1a5dca6b",
+   "name": "BLE Mesh Network modules|BLE Mesh Bearer Platform (rm_mesh_bearer_platform)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_mesh_bearer_platform_on_rm_mesh_bearer_platform",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/0ddb9eb7-4a84-402e-8c1e-6a0cf335ce47",
+   "name": "Azure RTOS NetX Crypto HW Acceleration (rm_netx_secure_crypto)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_netx_secure_crypto",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/6524c5e6-6f56-4213-a4f1-5b8760952e44",
+   "name": "NetX Duo Ethernet Driver (rm_netxduo_ether)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_netxduo_ether",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/ff46a851-03d5-4109-ae7b-f139c7dff9a4",
+   "name": "NetX Duo WiFi Driver (rm_netxduo_wifi)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_netxduo_wifi",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/3f28d76a-a3cf-41cf-aabf-569b365774be",
+   "name": "Ocrypto Port - H/W Accelerated (rm_ocrypto_port)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ocrypto_port",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/db4d0994-a681-47ec-89cd-94c75d04eaaf",
+   "name": "Ocrypto Port - TRNG Only (rm_ocrypto_port)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_ocrypto_trng_port",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "RTOS",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/fedd8b6c-d660-40a5-9928-ef82e6aa5009",
+   "name": "Azure RTOS ThreadX Port (rm_threadx_port)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_threadx_port",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/cf826fe9-3342-40b2-ba1f-d5138881b152",
+   "name": "TinyCrypt H/W Acceleration (rm_tinycrypt_port)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_tinycrypt_port",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/bdd60cc2-663c-4647-93da-be6c3dc65e0d",
+   "name": "TinyCrypt H/W Acceleration (rm_tinycrypt_port_aes2)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_tinycrypt_port_aes2",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Security",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/1a0ce4bb-21dd-4cac-ab12-429d1b340699",
+   "name": "TinyCrypt H/W Acceleration (TRNG Only)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_tinycrypt_trng_port",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "TrustZone",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/f893b3b0-ef55-4a40-88bd-66b547a87327",
+   "name": "ARM TrustZone Context RA Port (rm_tz_context)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_tz_context",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Storage",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/6ffe10ac-b876-46e0-a60a-18649f7d965e",
+   "name": "Virtual EEPROM on Flash (rm_vee_flash)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.rm_vee_flash",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Sensor",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/6029f565-2966-46cd-a5b7-f1421dbecd62",
+   "name": "RRH46410 Gas Sensor Module (rm_rrh46410) [Deprecated]",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.middleware.zmod4xxx_on_rrh46410",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/152110dc-42d0-42ee-acf8-497edf03fa5c",
+   "name": "BLE Driver (r_ble_extended)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.network_on_ble_a",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/67acabd3-547b-4fbb-bc40-7a525dfe86c2",
+   "name": "BLE Driver (r_ble_extended_freertos)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.network_on_ble_a_freertos",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/442715b2-87d6-430f-a636-6c9c2eda7c5d",
+   "name": "BLE Driver (r_ble_extended_threadx)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.network_on_ble_a_threadx",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/5ab6135e-7369-420a-84d2-93fbe8e3b8ae",
+   "name": "BLE Driver (r_ble_balance)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.network_on_ble_b",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/6127a79c-628d-47e8-92bd-d1df6060b3c7",
+   "name": "BLE Driver (r_ble_balance_freertos)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.network_on_ble_b_freertos",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/7b2d5e65-ef12-4a63-b001-dcdd6d010e52",
+   "name": "BLE Driver (r_ble_balance_threadx)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.network_on_ble_b_threadx",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/03e6af9f-80ff-4322-8579-dac7ee5d3a4a",
+   "name": "BLE Driver (r_ble_compact)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.network_on_ble_c",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/1d7fe6cc-ebaa-4943-8aff-9f4464947a28",
+   "name": "BLE Driver (r_ble_compact_freertos)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.network_on_ble_c_freertos",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Networking",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/3a571cb0-26f9-4f6e-a353-4da4f1799e86",
+   "name": "BLE Driver (r_ble_compact_threadx)",
+   "specifications": [
+    {
+     "ecosystem": "FSP",
+     "name": "module.network_on_ble_c_threadx",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Library",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/638feded-42a6-4789-a579-000000000001",
+   "name": "LED Brightness Control",
+   "specifications": [
+    {
+     "ecosystem": "Custom",
+     "name": "library.led_brightness_control",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Library",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/638feded-42a6-4789-a579-000000000002",
+   "name": "RTC Event Logging",
+   "specifications": [
+    {
+     "ecosystem": "Custom",
+     "name": "library.rtc_event_logging",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Library",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/638feded-42a6-4789-a579-000000000003",
+   "name": "BLE Beacon Broadcast",
+   "specifications": [
+    {
+     "ecosystem": "Custom",
+     "name": "library.ble_beacon_broadcast",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Library",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/638feded-42a6-4789-a579-000000000004",
+   "name": "Sensor data Transmission over BLE",
+   "specifications": [
+    {
+     "ecosystem": "Custom",
+     "name": "library.sensor_data_transmission_over_ble",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Library",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/638feded-42a6-4789-a579-000000000005",
+   "name": "OTA updates over BLE",
+   "specifications": [
+    {
+     "ecosystem": "Custom",
+     "name": "library.ota_updates_over_ble",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Library",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/638feded-42a6-4789-a579-000000000006",
+   "name": "I2C Sensor (ICM42671POCZ)",
+   "specifications": [
+    {
+     "ecosystem": "Custom",
+     "name": "library.i2c_sensor_icm42671pocz",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Library",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/638feded-42a6-4789-a579-000000000007",
+   "name": "RealityAI (motion tracker)",
+   "specifications": [
+    {
+     "ecosystem": "Custom",
+     "name": "library.reality_ai_motion_tracker",
+     "vendor": "Renesas"
+    }
+   ]
+  },
+  {
+   "category": "Library",
+   "id": "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:system-design:software-component/638feded-42a6-4789-a579-000000000008",
+   "name": "Hubble Terrestrial",
+   "specifications": [
+    {
+     "ecosystem": "Custom",
+     "name": "library.hubble_terrestrial",
+     "vendor": "Renesas"
+    }
+   ]
+  }
+ ]
+}
