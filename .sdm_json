@@ -1,0 +1,1017 @@
+{
+  "deviceModels" : [ {
+    "boardName" : "FPB-RA8E1",
+    "id" : "4ebaf16b-d007-4ffb-a61d-4f9b2d4ac3bd",
+    "mpn" : "R7FA8E1AFDCFB",
+    "peripherals" : [ {
+      "id" : "sci",
+      "instances" : [ {
+        "id" : "sci9",
+        "interfaceType" : "UART",
+        "modes" : [ {
+          "configurations" : [ {
+            "id" : "sci9.mode.asynchronousuart.free",
+            "parameters" : [ {
+              "name" : "fspConfigId",
+              "value" : "sci9.mode"
+            }, {
+              "name" : "fspDriverId",
+              "value" : "module.driver.uart_on_sci_b_uart"
+            } ],
+            "pinConfigs" : [ {
+              "function" : "RXD9",
+              "pinName" : "sci9.rxd9",
+              "pinValue" : "sci9.rxd9.p101",
+              "portName" : "P101"
+            }, {
+              "function" : "TXD9",
+              "pinName" : "sci9.txd9",
+              "pinValue" : "sci9.txd9.p102",
+              "portName" : "P102"
+            } ],
+            "pinDependencyConfigs" : [ {
+              "name" : "sci9.pairing",
+              "value" : "sci9.pairing.free"
+            } ]
+          } ],
+          "name" : "Asynchronous UART"
+        } ],
+        "name" : "SCI9",
+        "unit" : "9",
+        "virtualization" : "None"
+      } ],
+      "name" : "Connectivity:SCI"
+    }, {
+      "id" : "jtag_fslash_swd",
+      "instances" : [ {
+        "id" : "jtag_fslash_swd",
+        "interfaceType" : "SECURE_DEBUG",
+        "modes" : [ {
+          "configurations" : [ {
+            "id" : "jtag_fslash_swd.mode.jtag.free",
+            "parameters" : [ {
+              "name" : "fspConfigId",
+              "value" : "jtag_fslash_swd.mode"
+            } ],
+            "pinConfigs" : [ {
+              "function" : "TCK",
+              "pinName" : "jtag_fslash_swd.tck",
+              "pinValue" : "jtag_fslash_swd.tck.p211",
+              "portName" : "P211"
+            }, {
+              "function" : "TDI",
+              "pinName" : "jtag_fslash_swd.tdi",
+              "pinValue" : "jtag_fslash_swd.tdi.p208",
+              "portName" : "P208"
+            }, {
+              "function" : "TDO",
+              "pinName" : "jtag_fslash_swd.tdo",
+              "pinValue" : "jtag_fslash_swd.tdo.p209",
+              "portName" : "P209"
+            }, {
+              "function" : "TMS",
+              "pinName" : "jtag_fslash_swd.tms",
+              "pinValue" : "jtag_fslash_swd.tms.p210",
+              "portName" : "P210"
+            } ],
+            "pinDependencyConfigs" : [ {
+              "name" : "jtag_fslash_swd.pairing",
+              "value" : "jtag_fslash_swd.pairing.free"
+            } ]
+          } ],
+          "name" : "JTAG"
+        } ],
+        "name" : "JTAG/SWD",
+        "virtualization" : "None"
+      } ],
+      "name" : "Debug:JTAG/SWD"
+    }, {
+      "id" : "ceu",
+      "instances" : [ {
+        "id" : "ceu",
+        "interfaceType" : "CAMERA",
+        "modes" : [ {
+          "configurations" : [ {
+            "id" : "ceu.mode.custom.b",
+            "parameters" : [ {
+              "name" : "fspConfigId",
+              "value" : "ceu.mode"
+            } ],
+            "pinConfigs" : [ {
+              "function" : "VIO_CLK",
+              "pinName" : "ceu.vio_clk",
+              "pinValue" : "ceu.vio_clk.p708",
+              "portName" : "P708"
+            }, {
+              "function" : "VIO_D0",
+              "pinName" : "ceu.vio_d0",
+              "pinValue" : "ceu.vio_d0.p400",
+              "portName" : "P400"
+            }, {
+              "function" : "VIO_D1",
+              "pinName" : "ceu.vio_d1",
+              "pinValue" : "ceu.vio_d1.p401",
+              "portName" : "P401"
+            }, {
+              "function" : "VIO_D2",
+              "pinName" : "ceu.vio_d2",
+              "pinValue" : "ceu.vio_d2.p405",
+              "portName" : "P405"
+            }, {
+              "function" : "VIO_D3",
+              "pinName" : "ceu.vio_d3",
+              "pinValue" : "ceu.vio_d3.p406",
+              "portName" : "P406"
+            }, {
+              "function" : "VIO_D4",
+              "pinName" : "ceu.vio_d4",
+              "pinValue" : "ceu.vio_d4.p700",
+              "portName" : "P700"
+            }, {
+              "function" : "VIO_D5",
+              "pinName" : "ceu.vio_d5",
+              "pinValue" : "ceu.vio_d5.p701",
+              "portName" : "P701"
+            }, {
+              "function" : "VIO_D6",
+              "pinName" : "ceu.vio_d6",
+              "pinValue" : "ceu.vio_d6.p702",
+              "portName" : "P702"
+            }, {
+              "function" : "VIO_D7",
+              "pinName" : "ceu.vio_d7",
+              "pinValue" : "ceu.vio_d7.p703",
+              "portName" : "P703"
+            }, {
+              "function" : "VIO_HD",
+              "pinName" : "ceu.vio_hd",
+              "pinValue" : "ceu.vio_hd.p709",
+              "portName" : "P709"
+            }, {
+              "function" : "VIO_VD",
+              "pinName" : "ceu.vio_vd",
+              "pinValue" : "ceu.vio_vd.p710",
+              "portName" : "P710"
+            } ],
+            "pinDependencyConfigs" : [ {
+              "name" : "ceu.pairing",
+              "value" : "ceu.pairing.b"
+            } ]
+          } ],
+          "name" : "Custom"
+        } ],
+        "name" : "CEU",
+        "virtualization" : "None"
+      } ],
+      "name" : "HMI:CEU"
+    }, {
+      "id" : "irq",
+      "instances" : [ {
+        "id" : "irq11",
+        "interfaceType" : "IRQ",
+        "modes" : [ {
+          "configurations" : [ {
+            "id" : "irq11.mode.custom.free",
+            "parameters" : [ {
+              "name" : "fspConfigId",
+              "value" : "irq11.mode"
+            } ],
+            "pinConfigs" : [ {
+              "channel" : "irq11.irq11_dash_ds",
+              "function" : "IRQ11-DS",
+              "pinName" : "irq11.irq11_dash_ds",
+              "pinValue" : "irq11.irq11_dash_ds.p006",
+              "portName" : "P006"
+            } ],
+            "pinDependencyConfigs" : [ {
+              "name" : "irq11.pairing",
+              "value" : "irq11.pairing.free"
+            } ]
+          } ],
+          "name" : "Custom"
+        } ],
+        "name" : "IRQ11",
+        "unit" : "11",
+        "virtualization" : "Channel"
+      }, {
+        "id" : "irq13",
+        "interfaceType" : "IRQ",
+        "modes" : [ {
+          "configurations" : [ {
+            "id" : "irq13.mode.custom.free",
+            "parameters" : [ {
+              "name" : "fspConfigId",
+              "value" : "irq13.mode"
+            } ],
+            "pinConfigs" : [ {
+              "channel" : "irq13.irq13_dash_ds",
+              "function" : "IRQ13-DS",
+              "pinName" : "irq13.irq13_dash_ds",
+              "pinValue" : "irq13.irq13_dash_ds.p009",
+              "portName" : "P009"
+            } ],
+            "pinDependencyConfigs" : [ {
+              "name" : "irq13.pairing",
+              "value" : "irq13.pairing.free"
+            } ]
+          } ],
+          "name" : "Custom"
+        } ],
+        "name" : "IRQ13",
+        "unit" : "13",
+        "virtualization" : "Channel"
+      }, {
+        "id" : "irq14",
+        "interfaceType" : "IRQ",
+        "modes" : [ {
+          "configurations" : [ {
+            "id" : "irq14.mode.custom.free",
+            "parameters" : [ {
+              "name" : "fspConfigId",
+              "value" : "irq14.mode"
+            } ],
+            "pinConfigs" : [ {
+              "channel" : "irq14.irq14",
+              "function" : "IRQ14",
+              "pinName" : "irq14.irq14",
+              "pinValue" : "irq14.irq14.p010",
+              "portName" : "P010"
+            } ],
+            "pinDependencyConfigs" : [ {
+              "name" : "irq14.pairing",
+              "value" : "irq14.pairing.free"
+            } ]
+          } ],
+          "name" : "Custom"
+        } ],
+        "name" : "IRQ14",
+        "unit" : "14",
+        "virtualization" : "Channel"
+      } ],
+      "name" : "Interrupt:IRQ"
+    } ],
+    "ports" : [ {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "RXD9",
+        "peripheralInstance" : "sci9"
+      } ],
+      "id" : "p101",
+      "name" : "P101",
+      "pin" : "105"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "TXD9",
+        "peripheralInstance" : "sci9"
+      } ],
+      "id" : "p102",
+      "name" : "P102",
+      "pin" : "104"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "TCK",
+        "peripheralInstance" : "jtag_fslash_swd"
+      } ],
+      "id" : "p211",
+      "name" : "P211",
+      "pin" : "50"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "TDI",
+        "peripheralInstance" : "jtag_fslash_swd"
+      } ],
+      "id" : "p208",
+      "name" : "P208",
+      "pin" : "53"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "TDO",
+        "peripheralInstance" : "jtag_fslash_swd"
+      } ],
+      "id" : "p209",
+      "name" : "P209",
+      "pin" : "52"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "TMS",
+        "peripheralInstance" : "jtag_fslash_swd"
+      } ],
+      "id" : "p210",
+      "name" : "P210",
+      "pin" : "51"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "VIO_CLK",
+        "peripheralInstance" : "ceu"
+      } ],
+      "id" : "p708",
+      "name" : "P708",
+      "pin" : "27"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "VIO_D0",
+        "peripheralInstance" : "ceu"
+      } ],
+      "id" : "p400",
+      "name" : "P400",
+      "pin" : "1"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "VIO_D1",
+        "peripheralInstance" : "ceu"
+      } ],
+      "id" : "p401",
+      "name" : "P401",
+      "pin" : "2"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "VIO_D2",
+        "peripheralInstance" : "ceu"
+      } ],
+      "id" : "p405",
+      "name" : "P405",
+      "pin" : "6"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "VIO_D3",
+        "peripheralInstance" : "ceu"
+      } ],
+      "id" : "p406",
+      "name" : "P406",
+      "pin" : "7"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "VIO_D4",
+        "peripheralInstance" : "ceu"
+      } ],
+      "id" : "p700",
+      "name" : "P700",
+      "pin" : "8"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "VIO_D5",
+        "peripheralInstance" : "ceu"
+      } ],
+      "id" : "p701",
+      "name" : "P701",
+      "pin" : "9"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "VIO_D6",
+        "peripheralInstance" : "ceu"
+      } ],
+      "id" : "p702",
+      "name" : "P702",
+      "pin" : "10"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "VIO_D7",
+        "peripheralInstance" : "ceu"
+      } ],
+      "id" : "p703",
+      "name" : "P703",
+      "pin" : "11"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "VIO_HD",
+        "peripheralInstance" : "ceu"
+      } ],
+      "id" : "p709",
+      "name" : "P709",
+      "pin" : "26"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "VIO_VD",
+        "peripheralInstance" : "ceu"
+      } ],
+      "id" : "p710",
+      "name" : "P710",
+      "pin" : "25"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "IRQ11-DS",
+        "peripheralInstance" : "irq11"
+      } ],
+      "id" : "p006",
+      "name" : "P006",
+      "pin" : "131"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "IRQ13-DS",
+        "peripheralInstance" : "irq13"
+      } ],
+      "id" : "p009",
+      "name" : "P009",
+      "pin" : "128"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "IRQ14",
+        "peripheralInstance" : "irq14"
+      } ],
+      "id" : "p010",
+      "name" : "P010",
+      "pin" : "127"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "XCIN",
+        "peripheralInstance" : "cgc"
+      } ],
+      "id" : "xcin",
+      "name" : "XCIN",
+      "pin" : "16"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "XCOUT",
+        "peripheralInstance" : "cgc"
+      } ],
+      "id" : "xcout",
+      "name" : "XCOUT",
+      "pin" : "17"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "AVCC0",
+        "peripheralInstance" : "system"
+      } ],
+      "id" : "avcc0",
+      "name" : "AVCC0",
+      "pin" : "123"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "AVSS0",
+        "peripheralInstance" : "system"
+      } ],
+      "id" : "avss0",
+      "name" : "AVSS0",
+      "pin" : "124"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "RES",
+        "peripheralInstance" : "system"
+      } ],
+      "id" : "res",
+      "name" : "RES",
+      "pin" : "54"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "VBATT",
+        "peripheralInstance" : "system"
+      } ],
+      "id" : "vbatt",
+      "name" : "VBATT",
+      "pin" : "14"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "VCC",
+        "peripheralInstance" : "system"
+      } ],
+      "id" : "vcc",
+      "name" : "VCC",
+      "pin" : "139"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "VCC2",
+        "peripheralInstance" : "system"
+      } ],
+      "id" : "vcc2",
+      "name" : "VCC2",
+      "pin" : "106"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "VCC_DCDC",
+        "peripheralInstance" : "system"
+      } ],
+      "id" : "vcc_dcdc",
+      "name" : "VCC_DCDC",
+      "pin" : "89"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "VCC_USB",
+        "peripheralInstance" : "system"
+      } ],
+      "id" : "vcc_usb",
+      "name" : "VCC_USB",
+      "pin" : "40"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "VCL",
+        "peripheralInstance" : "system"
+      } ],
+      "id" : "vcl",
+      "name" : "VCL",
+      "pin" : "116"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "VLO",
+        "peripheralInstance" : "system"
+      } ],
+      "id" : "vlo",
+      "name" : "VLO",
+      "pin" : "91"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "VREFH",
+        "peripheralInstance" : "system"
+      } ],
+      "id" : "vrefh",
+      "name" : "VREFH",
+      "pin" : "122"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "VREFH0",
+        "peripheralInstance" : "system"
+      } ],
+      "id" : "vrefh0",
+      "name" : "VREFH0",
+      "pin" : "126"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "VREFL",
+        "peripheralInstance" : "system"
+      } ],
+      "id" : "vrefl",
+      "name" : "VREFL",
+      "pin" : "121"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "VREFL0",
+        "peripheralInstance" : "system"
+      } ],
+      "id" : "vrefl0",
+      "name" : "VREFL0",
+      "pin" : "125"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "VSS",
+        "peripheralInstance" : "system"
+      } ],
+      "id" : "vss",
+      "name" : "VSS",
+      "pin" : "138"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "VSS_DCDC",
+        "peripheralInstance" : "system"
+      } ],
+      "id" : "vss_dcdc",
+      "name" : "VSS_DCDC",
+      "pin" : "92"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "VSS_USB",
+        "peripheralInstance" : "system"
+      } ],
+      "id" : "vss_usb",
+      "name" : "VSS_USB",
+      "pin" : "37"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "GPIO"
+      } ],
+      "id" : "p001",
+      "name" : "P001",
+      "pin" : "136"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "GPIO"
+      } ],
+      "id" : "p003",
+      "name" : "P003",
+      "pin" : "134"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "GPIO"
+      } ],
+      "id" : "p004",
+      "name" : "P004",
+      "pin" : "133"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "GPIO"
+      } ],
+      "id" : "p007",
+      "name" : "P007",
+      "pin" : "130"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "GPIO"
+      } ],
+      "id" : "p014",
+      "name" : "P014",
+      "pin" : "120"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "GPIO"
+      } ],
+      "id" : "p015",
+      "name" : "P015",
+      "pin" : "119"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "GPIO"
+      } ],
+      "id" : "p105",
+      "name" : "P105",
+      "pin" : "101"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "GPIO"
+      } ],
+      "id" : "p106",
+      "name" : "P106",
+      "pin" : "100"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "GPIO"
+      } ],
+      "id" : "p107",
+      "name" : "P107",
+      "pin" : "99"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "GPIO"
+      } ],
+      "id" : "p112",
+      "name" : "P112",
+      "pin" : "73"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "GPIO"
+      } ],
+      "id" : "p113",
+      "name" : "P113",
+      "pin" : "74"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "GPIO"
+      } ],
+      "id" : "p114",
+      "name" : "P114",
+      "pin" : "75"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "GPIO"
+      } ],
+      "id" : "p203",
+      "name" : "P203",
+      "pin" : "44"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "GPIO"
+      } ],
+      "id" : "p204",
+      "name" : "P204",
+      "pin" : "43"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "GPIO"
+      } ],
+      "id" : "p300",
+      "name" : "P300",
+      "pin" : "72"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "GPIO"
+      } ],
+      "id" : "p302",
+      "name" : "P302",
+      "pin" : "70"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "GPIO"
+      } ],
+      "id" : "p303",
+      "name" : "P303",
+      "pin" : "69"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "GPIO"
+      } ],
+      "id" : "p309",
+      "name" : "P309",
+      "pin" : "61"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "GPIO"
+      } ],
+      "id" : "p310",
+      "name" : "P310",
+      "pin" : "60"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "GPIO"
+      } ],
+      "id" : "p311",
+      "name" : "P311",
+      "pin" : "59"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "GPIO"
+      } ],
+      "id" : "p404",
+      "name" : "P404",
+      "pin" : "5"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "GPIO"
+      } ],
+      "id" : "p408",
+      "name" : "P408",
+      "pin" : "35"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "GPIO"
+      } ],
+      "id" : "p604",
+      "name" : "P604",
+      "pin" : "94"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "GPIO"
+      } ],
+      "id" : "p605",
+      "name" : "P605",
+      "pin" : "93"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "GPIO"
+      } ],
+      "id" : "p609",
+      "name" : "P609",
+      "pin" : "77"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "GPIO"
+      } ],
+      "id" : "p610",
+      "name" : "P610",
+      "pin" : "80"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "GPIO"
+      } ],
+      "id" : "p611",
+      "name" : "P611",
+      "pin" : "81"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "GPIO"
+      } ],
+      "id" : "p612",
+      "name" : "P612",
+      "pin" : "82"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "GPIO"
+      } ],
+      "id" : "p614",
+      "name" : "P614",
+      "pin" : "84"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "GPIO"
+      } ],
+      "id" : "p801",
+      "name" : "P801",
+      "pin" : "110"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "GPIO"
+      } ],
+      "id" : "p802",
+      "name" : "P802",
+      "pin" : "111"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "GPIO"
+      } ],
+      "id" : "p803",
+      "name" : "P803",
+      "pin" : "112"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "GPIO"
+      } ],
+      "id" : "p804",
+      "name" : "P804",
+      "pin" : "113"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "GPIO"
+      } ],
+      "id" : "p809",
+      "name" : "P809",
+      "pin" : "115"
+    } ]
+  } ],
+  "hardwareModels" : [ {
+    "functionalBlockIds" : [ ],
+    "hardwareComponents" : [ {
+      "deviceModelId" : "4ebaf16b-d007-4ffb-a61d-4f9b2d4ac3bd",
+      "id" : "f9ac863e-ee45-4653-80d5-91ee5c13170b",
+      "name" : "R7FA8E1AFDCFB",
+      "parameters" : [ ],
+      "sdmReferenceDesignator" : "HC-944048594"
+    } ],
+    "id" : "1574240d-1559-4c1b-904f-fe917dc05231",
+    "sdmReferenceDesignator" : "HM-1052831458"
+  } ],
+  "id" : "285b7d86-fe27-4351-9a0b-aa5e553d07b3",
+  "schemaVersion" : "v1.0.0",
+  "softwareModels" : [ {
+    "deviceModelId" : "4ebaf16b-d007-4ffb-a61d-4f9b2d4ac3bd",
+    "id" : "4a46fbf4-60da-4fe9-a1ef-485231ff8e73",
+    "implementedBy" : "grid:workspace:8dd71e9c-baac-438f-8f67-1abe126ba239:software:software-project/D4A59A3F-4641-46D1-9CB4-8806B28700FC",
+    "name" : "UART Serial COM using RA8E1 FPB UART UART Serial COM",
+    "sdmReferenceDesignator" : "SM1",
+    "softwareComponents" : [ ],
+    "softwareStackInstances" : [ {
+      "dependencyIds" : [ ],
+      "id" : "module.driver.ioport_on_ioport.0",
+      "name" : "g_ioport I/O Port (r_ioport)",
+      "parameters" : [ ],
+      "specification" : {
+        "ecosystem" : "FSP",
+        "name" : "I/O Port (r_ioport)",
+        "vendor" : "Renesas",
+        "version" : "6.5.0"
+      }
+    }, {
+      "dependencyIds" : [ ],
+      "id" : "module.driver.uart_on_sci_b_uart.1576560627",
+      "name" : "g_uart_jlob_vcom UART (r_sci_b_uart)",
+      "parameters" : [ {
+        "id" : "module.driver.uart.channel",
+        "name" : "Channel",
+        "value" : "9"
+      } ],
+      "peripheralInstanceId" : "sci9",
+      "specification" : {
+        "ecosystem" : "FSP",
+        "name" : "UART (r_sci_b_uart)",
+        "vendor" : "Renesas",
+        "version" : "6.5.0"
+      }
+    }, {
+      "dependencyIds" : [ ],
+      "id" : "module.driver.spi_on_spi_b.361301260",
+      "name" : "g_spi0 SPI (r_spi_b)",
+      "parameters" : [ {
+        "id" : "module.driver.spi_b.channel",
+        "name" : "Channel",
+        "value" : "0"
+      } ],
+      "specification" : {
+        "ecosystem" : "FSP",
+        "name" : "SPI (r_spi_b)",
+        "vendor" : "Renesas",
+        "version" : "6.5.0"
+      }
+    } ]
+  } ],
+  "version" : 1
+}
