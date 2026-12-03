@@ -8,6 +8,10 @@
             [1] = sci_b_uart_txi_isr, /* SCI9 TXI (Transmit data empty) */
             [2] = sci_b_uart_tei_isr, /* SCI9 TEI (Transmit end) */
             [3] = sci_b_uart_eri_isr, /* SCI9 ERI (Receive error) */
+            [4] = spi_b_rxi_isr, /* SPI0 RXI (Receive buffer full) */
+            [5] = spi_b_txi_isr, /* SPI0 TXI (Transmit buffer empty) */
+            [6] = spi_b_tei_isr, /* SPI0 TEI (Transmission complete event) */
+            [7] = spi_b_eri_isr, /* SPI0 ERI (Error) */
         };
         #if BSP_FEATURE_ICU_HAS_IELSR
         const bsp_interrupt_event_t g_interrupt_event_link_select[BSP_ICU_VECTOR_NUM_ENTRIES] =
@@ -16,6 +20,10 @@
             [1] = BSP_PRV_VECT_ENUM(EVENT_SCI9_TXI,GROUP1), /* SCI9 TXI (Transmit data empty) */
             [2] = BSP_PRV_VECT_ENUM(EVENT_SCI9_TEI,GROUP2), /* SCI9 TEI (Transmit end) */
             [3] = BSP_PRV_VECT_ENUM(EVENT_SCI9_ERI,GROUP3), /* SCI9 ERI (Receive error) */
+            [4] = BSP_PRV_VECT_ENUM(EVENT_SPI0_RXI,GROUP4), /* SPI0 RXI (Receive buffer full) */
+            [5] = BSP_PRV_VECT_ENUM(EVENT_SPI0_TXI,GROUP5), /* SPI0 TXI (Transmit buffer empty) */
+            [6] = BSP_PRV_VECT_ENUM(EVENT_SPI0_TEI,GROUP6), /* SPI0 TEI (Transmission complete event) */
+            [7] = BSP_PRV_VECT_ENUM(EVENT_SPI0_ERI,GROUP7), /* SPI0 ERI (Error) */
         };
         #endif
         #endif
