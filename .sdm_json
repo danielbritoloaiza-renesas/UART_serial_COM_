@@ -42,6 +42,54 @@
       } ],
       "name" : "Connectivity:SCI"
     }, {
+      "id" : "spi",
+      "instances" : [ {
+        "id" : "spi0",
+        "interfaceType" : "SPI",
+        "modes" : [ {
+          "configurations" : [ {
+            "id" : "spi0.mode.custom.free",
+            "parameters" : [ {
+              "name" : "fspConfigId",
+              "value" : "spi0.mode"
+            }, {
+              "name" : "fspDriverId",
+              "value" : "module.driver.spi_on_spi_b"
+            } ],
+            "pinConfigs" : [ {
+              "function" : "MISO0",
+              "pinName" : "spi0.miso0",
+              "pinValue" : "spi0.miso0.p313",
+              "portName" : "P313"
+            }, {
+              "function" : "MOSI0",
+              "pinName" : "spi0.mosi0",
+              "pinValue" : "spi0.mosi0.p115",
+              "portName" : "P115"
+            }, {
+              "function" : "RSPCK0",
+              "pinName" : "spi0.rspck0",
+              "pinValue" : "spi0.rspck0.p203",
+              "portName" : "P203"
+            }, {
+              "function" : "SSLA0",
+              "pinName" : "spi0.ssla0",
+              "pinValue" : "spi0.ssla0.p114",
+              "portName" : "P114"
+            } ],
+            "pinDependencyConfigs" : [ {
+              "name" : "spi0.pairing",
+              "value" : "spi0.pairing.free"
+            } ]
+          } ],
+          "name" : "Custom"
+        } ],
+        "name" : "SPI0",
+        "unit" : "0",
+        "virtualization" : "None"
+      } ],
+      "name" : "Connectivity:SPI"
+    }, {
       "id" : "jtag_fslash_swd",
       "instances" : [ {
         "id" : "jtag_fslash_swd",
@@ -270,6 +318,46 @@
       "id" : "p102",
       "name" : "P102",
       "pin" : "104"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "MISO0",
+        "peripheralInstance" : "spi0"
+      } ],
+      "id" : "p313",
+      "name" : "P313",
+      "pin" : "46"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "MOSI0",
+        "peripheralInstance" : "spi0"
+      } ],
+      "id" : "p115",
+      "name" : "P115",
+      "pin" : "76"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "RSPCK0",
+        "peripheralInstance" : "spi0"
+      } ],
+      "id" : "p203",
+      "name" : "P203",
+      "pin" : "44"
+    }, {
+      "configurations" : [ ],
+      "connections" : [ ],
+      "functions" : [ {
+        "name" : "SSLA0",
+        "peripheralInstance" : "spi0"
+      } ],
+      "id" : "p114",
+      "name" : "P114",
+      "pin" : "75"
     }, {
       "configurations" : [ ],
       "connections" : [ ],
@@ -745,24 +833,6 @@
       "functions" : [ {
         "name" : "GPIO"
       } ],
-      "id" : "p114",
-      "name" : "P114",
-      "pin" : "75"
-    }, {
-      "configurations" : [ ],
-      "connections" : [ ],
-      "functions" : [ {
-        "name" : "GPIO"
-      } ],
-      "id" : "p203",
-      "name" : "P203",
-      "pin" : "44"
-    }, {
-      "configurations" : [ ],
-      "connections" : [ ],
-      "functions" : [ {
-        "name" : "GPIO"
-      } ],
       "id" : "p204",
       "name" : "P204",
       "pin" : "43"
@@ -1005,6 +1075,7 @@
         "name" : "Channel",
         "value" : "0"
       } ],
+      "peripheralInstanceId" : "spi0",
       "specification" : {
         "ecosystem" : "FSP",
         "name" : "SPI (r_spi_b)",
@@ -1013,5 +1084,5 @@
       }
     } ]
   } ],
-  "version" : 1
+  "version" : 3
 }
